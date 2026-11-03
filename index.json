@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "plugins": [
+    {
+      "id": "hello",
+      "title": "Hello",
+      "description": "A test plugin that adds a status bar item saying Hello.",
+      "author": "foliarn",
+      "homepage": "https://github.com/foliarn/mtee-plugins",
+      "licence": "GPL-3.0-or-later",
+      "uses_network": false,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "api_version": 1,
+          "python": "3.12",
+          "platform": "any",
+          "url": "https://github.com/foliarn/mtee-plugins/releases/download/hello-0.1.0/hello-0.1.0.mteeplugin",
+          "sha256": "1ac6bc3220497482b90e5f73fd99e9df4c07a88ce857593e589ce0e00ea2d51c",
+          "size": 26889,
+          "released": "2026-11-03"
+        }
+      ]
+    }
+  ]
+}
