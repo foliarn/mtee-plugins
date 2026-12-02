@@ -21,6 +21,27 @@
           "released": "2026-11-03"
         }
       ]
+    },
+    {
+      "id": "remote",
+      "title": "MTEE Remote",
+      "description": "Stream, back up and sync your library with your own MTEE Remote server (self-hosted, Docker).",
+      "author": "foliarn",
+      "homepage": "https://github.com/foliarn/mtee-remote",
+      "licence": "GPL-3.0-or-later",
+      "uses_network": true,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "api_version": 1,
+          "python": "3.12",
+          "platform": "any",
+          "url": "https://github.com/foliarn/mtee-remote/releases/download/v0.1.0/remote-0.1.0.mteeplugin",
+          "sha256": "3d29a17d38f7dbf429d0775a8e6eada31bbcc7cda6e82eb9fe0dc05fa97be5e5",
+          "size": 246059,
+          "released": "2026-12-02"
+        }
+      ]
     }
   ]
 }
