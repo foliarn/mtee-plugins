@@ -2,27 +2,6 @@
   "schema": 1,
   "plugins": [
     {
-      "id": "hello",
-      "title": "Hello",
-      "description": "A test plugin that adds a status bar item saying Hello.",
-      "author": "foliarn",
-      "homepage": "https://github.com/foliarn/mtee-plugins",
-      "licence": "GPL-3.0-or-later",
-      "uses_network": false,
-      "versions": [
-        {
-          "version": "0.1.0",
-          "api_version": 1,
-          "python": "3.12",
-          "platform": "any",
-          "url": "https://github.com/foliarn/mtee-plugins/releases/download/hello-0.1.0/hello-0.1.0.mteeplugin",
-          "sha256": "1ac6bc3220497482b90e5f73fd99e9df4c07a88ce857593e589ce0e00ea2d51c",
-          "size": 26889,
-          "released": "2026-11-03"
-        }
-      ]
-    },
-    {
       "id": "remote",
       "title": "MTEE Remote",
       "description": "Stream, back up and sync your library with your own MTEE Remote server (self-hosted, Docker).",
@@ -40,6 +19,27 @@
           "sha256": "3d29a17d38f7dbf429d0775a8e6eada31bbcc7cda6e82eb9fe0dc05fa97be5e5",
           "size": 246059,
           "released": "2026-12-02"
+        }
+      ]
+    },
+    {
+      "id": "rekordbox",
+      "title": "Rekordbox",
+      "description": "Shows the tracklists of Rekordbox recordings and exports playlists to Rekordbox (rekordbox.xml).",
+      "author": "foliarn",
+      "homepage": "https://github.com/foliarn/mtee-plugins",
+      "licence": "GPL-3.0-or-later",
+      "uses_network": false,
+      "versions": [
+        {
+          "version": "0.1.0",
+          "api_version": 1,
+          "python": "3.12",
+          "platform": "any",
+          "url": "https://github.com/foliarn/mtee-plugins/releases/download/rekordbox-0.1.0/rekordbox-0.1.0.mteeplugin",
+          "sha256": "96d967b4ed1f9409bf9986ceea03f706da1426538c34f7d1ce15cb57ec21f869",
+          "size": 69430,
+          "released": "2026-12-17"
         }
       ]
     }
